@@ -1,0 +1,28 @@
+# Entornos virtuales de Python
+TensorFlow/
+venv/
+env/
+ENV/
+*.pyc
+__pycache__/
+
+# Archivos temporales
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Datasets - Son muy pesados para Git
+Datasets/
+
+# Modelos entrenados - Archivos grandes
+modelosEntrenados/
+
+# Videos y contenido multimedia pesado
+VidOriginales/
+VidCreados/
+
+# Imágenes (opcional - descomenta si son muchas o muy pesadas)
+# ImgOriginales/
+# ImgCreadas/
+# Frames/
